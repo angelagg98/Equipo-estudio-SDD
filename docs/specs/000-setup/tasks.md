@@ -1,6 +1,6 @@
 # Tasks 000
 - [x] T1: Crear /backend con Spring Initializr (Maven, Java 21, Spring Web)
-- [ ] T2: Crear HealthController con GET /api/health y permitir CORS desde localhost:4200
+- [x] T2: Crear HealthController con GET /api/health y permitir CORS desde localhost:4200
 - [ ] T3: Prueba unitaria de /api/health y verificar que ./mvnw test pasa
 - [ ] T4: Crear /frontend con Angular CLI (standalone, sin SSR)
 - [ ] T5: Mostrar "Equipos de Estudio" y el estado de la API en AppComponent
