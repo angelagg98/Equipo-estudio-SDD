@@ -1,5 +1,5 @@
 # Tasks 001
-- [ ] T1: Instalar MySQL y crear las bases de datos equipos_estudio y equipos_estudio_test (lo hace la desarrolladora)
+- [x] T1: Instalar MySQL y crear las bases de datos equipos_estudio y equipos_estudio_test (lo hace la desarrolladora)
 - [ ] T2: Agregar dependencias, configurar la conexión con backend/.env y crear la migración V1 de usuarios
 - [ ] T3: Registro: POST /api/auth/registro con BCrypt y validaciones, con sus pruebas
 - [ ] T4: Login: POST /api/auth/login con JWT de 24 horas y rutas protegidas, con sus pruebas
