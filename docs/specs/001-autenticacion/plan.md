@@ -22,3 +22,4 @@
 ## Pruebas
 - Backend: registro correcto, correo repetido, contraseña corta, login correcto, login incorrecto, /api/usuarios/yo sin token devuelve 401, la contraseña se guarda cifrada y el token vence a las 24 horas.
 - Frontend: el guard redirige a /login sin token y la pantalla de inicio muestra el nombre.
+- Las pruebas usan una base de datos aparte llamada equipos_estudio_test.
